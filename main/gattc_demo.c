@@ -26,7 +26,7 @@
 #define MQTT_USERNAME "Broker"
 #define MQTT_PASSWORD "1234"
 #define WIFI_SSID "A1_91627774"
-#define WIFI_PASSWORD "XxaRrZZ9"
+#define WIFI_PASSWORD "XxaRrZZ9" 
 
 static esp_mqtt_client_handle_t mqtt_client;
 static bool mqtt_connected;
