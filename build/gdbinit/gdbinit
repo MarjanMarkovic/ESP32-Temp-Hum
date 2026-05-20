@@ -1,0 +1,2 @@
+source C:/ESP32Projects/ESP32-Temp-Hum/build/gdbinit/symbols
+source C:/ESP32Projects/ESP32-Temp-Hum/build/gdbinit/connect

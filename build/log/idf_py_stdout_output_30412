@@ -1,0 +1,11 @@
+Command: cmake -G Ninja -B C:\ESP32Projects\ESP32-Temp-Hum\build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Espressif\tools\python\v6.0.1\venv\Scripts\python.exe -DESP_PLATFORM=1 -DCMAKE_MAKE_PROGRAM=C:/Espressif/tools/ninja/1.12.1/ninja.exe -DCCACHE_ENABLE=False C:\ESP32Projects\ESP32-Temp-Hum
+-- IDF_TARGET is not set, guessed 'esp32' from sdkconfig 'C:/ESP32Projects/ESP32-Temp-Hum/sdkconfig'
+-- Found Git: C:/Espressif/tools/git/bin/git.exe (found version "2.54.0.windows.1")
+-- Component directory C:/esp/v6.0.1/esp-idf/components/mqtt does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - ON
+-- The C compiler identification is unknown
+-- The CXX compiler identification is unknown
+-- The ASM compiler identification is unknown
+-- Found assembler: xtensa-esp32-elf-gcc
+-- Warning: Did not find file Compiler/-ASM
+-- Configuring incomplete, errors occurred!
